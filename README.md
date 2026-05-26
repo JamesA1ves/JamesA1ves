@@ -2,12 +2,7 @@
 
 🎓 Estudante de Ciência da Computação
 
-💻 Estudando e desenvolvendo projetos com:
-- Java
-- Python
-- SQL
-- Backend
-- Visualização de Dados
+💻 Java | Python | SQL | Backend | Data Visualization
 
 🛠 Tecnologias
 - Java
