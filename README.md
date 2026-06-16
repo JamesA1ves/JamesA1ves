@@ -11,3 +11,5 @@
 - Pandas
 - Matplotlib
 - SQL
+
+![](https://komarev.com/ghpvc/?username=JamesA1ves&style=pixel)
