@@ -11,5 +11,4 @@
 - Pandas
 - Matplotlib
 - SQL
-- 
 ![](https://hit.yhype.me/github/profile?account_id=108427767)
