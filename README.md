@@ -13,3 +13,4 @@
 - SQL
 
 ![](https://komarev.com/ghpvc/?username=JamesA1ves&style=pixel)
+![](https://hit.yhype.me/github/profile?account_id=108427767)
